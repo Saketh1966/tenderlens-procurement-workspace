@@ -1,0 +1,17 @@
+﻿All checks passed!
+============================= test session starts =============================
+platform win32 -- Python 3.12.1, pytest-9.2.0, pluggy-1.7.0 -- D:\python\New folder (10)\portfolio-builds\tenderlens-procurement-workspace\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\python\New folder (10)\portfolio-builds\tenderlens-procurement-workspace
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.17.0, huggingface_hub-2.8.0
+collecting ... collected 4 items
+
+tests/test_tenderlens.py::test_sanitize_strips_xss_and_prompt_injection PASSED [ 25%]
+tests/test_tenderlens.py::test_versioning_duplicates_stale_and_updates PASSED [ 50%]
+tests/test_tenderlens.py::test_missing_fields_stay_unknown_and_stale_flagged PASSED [ 75%]
+tests/test_tenderlens.py::test_retriever_modes_and_api_end_to_end PASSED [100%]
+
+============================= 4 passed in 12.65s ==============================
+E2E smoke PASSED: cards=8, bench_rows=3, console_errors=0, page_errors=0 (reports/ui_dashboard.png)

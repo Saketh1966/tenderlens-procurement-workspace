@@ -1,0 +1,16 @@
+seed: 42
+
+dataset:
+  name: "UK Contracts Finder OCDS Public Notices"
+  docs_url: "https://www.gov.uk/government/publications/open-contracting"
+  api_url: "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search"
+  license: "Open Government Licence v3.0 (Crown Copyright)"
+  license_url: "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+
+retrieval:
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  local_model_dir: "artifacts/st_model"
+  rrf_k: 60
+  bm25_weight: 0.45
+  dense_weight: 0.55
+  top_k: 10
