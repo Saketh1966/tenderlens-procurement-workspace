@@ -1,0 +1,55 @@
+{
+  "project_number": 5,
+  "project_name": "TenderLens — SME Tender Intelligence",
+  "track": "AI/SDE",
+  "track_code": "A5",
+  "status": "COMPLETE",
+  "repo": "Saketh1966/tenderlens-procurement-workspace",
+  "repo_url": "https://github.com/Saketh1966/tenderlens-procurement-workspace",
+  "implementation_commit_sha": "575adb84e4bc15784266b18b5dde6d32ea7b7369",
+  "ai_assisted": true,
+  "dataset": {
+    "name": "UK Contracts Finder OCDS Public Notices",
+    "license": "Open Government Licence v3.0 (Crown Copyright)",
+    "raw_sha256": "208ec46644a71e7557ef5f897b5efb65108dfa74d9fb3d2ab2261ee5e3d197ba",
+    "raw_releases": 400,
+    "canonical_notices": 350,
+    "duplicates_skipped": 15,
+    "stale_ignored": 35
+  },
+  "metrics": {
+    "eval_split": {"dev": 30, "heldout": 70},
+    "bm25_ndcg_at_10": 0.6284,
+    "bm25_recall_at_10": 0.6674,
+    "bm25_mrr_at_10": 0.8875,
+    "bm25_p95_ms": 33.64,
+    "dense_ndcg_at_10": 0.3905,
+    "dense_recall_at_10": 0.4997,
+    "dense_p95_ms": 30.23,
+    "hybrid_ndcg_at_10": 0.5275,
+    "hybrid_recall_at_10": 0.6077,
+    "hybrid_mrr_at_10": 0.8423,
+    "hybrid_p95_ms": 62.98,
+    "extraction_field_macro_f1": 1.0,
+    "supported_citation_rate": 1.0,
+    "unknown_handling_rate": 1.0,
+    "false_eligible_rate": 0.0,
+    "pytest_passed": 4,
+    "pytest_total": 4,
+    "e2e_console_errors": 0
+  },
+  "cv_bullets": [
+    "Built FastAPI/SQLite OCDS workspace indexing 350 UK notices with versioned upsert & XSS/prompt sanitization",
+    "Evaluated BM25 vs MiniLM/FAISS vs RRF on 70 held-out cases: BM25 0.6284 nDCG@10 (33.64ms p95), RRF 0.5275",
+    "Verified cited eligibility (100% citation/UNKNOWN on 72 missing fields, 0% false-eligible) & 4 pytest + E2E UI"
+  ],
+  "evidence_files": [
+    "reports/data_card.md",
+    "reports/benchmark.json",
+    "reports/benchmark.md",
+    "reports/test_results.txt",
+    "reports/ui_dashboard.png",
+    "reports/CV_EVIDENCE.md",
+    "ci/github-actions-ci.yml"
+  ]
+}
